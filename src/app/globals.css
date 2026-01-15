@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  background-color: #fdf8f3;
+}
+
+body {
+  @apply bg-sand text-night font-body antialiased;
+  background-image: var(--bg-pattern, radial-gradient(circle at 1px 1px, rgba(0, 0, 0, 0.06) 1px, transparent 0));
+  background-size: 22px 22px;
+}
+
+.hero-grid {
+  background: radial-gradient(circle at 20% 20%, rgba(200, 117, 35, 0.15), transparent 26%),
+    radial-gradient(circle at 80% 10%, rgba(12, 27, 51, 0.12), transparent 28%),
+    radial-gradient(circle at 50% 70%, rgba(223, 147, 65, 0.14), transparent 30%);
+}
+
+.card-surface {
+  @apply bg-white/70 backdrop-blur shadow-lg border border-orange-100;
+}
+
+.section-title {
+  @apply text-3xl md:text-4xl font-display tracking-tight text-night;
+}

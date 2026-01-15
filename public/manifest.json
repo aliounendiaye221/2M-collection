@@ -1,0 +1,16 @@
+{
+  "name": "2M COLLECTION",
+  "short_name": "2M",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fdf8f3",
+  "theme_color": "#0c1b33",
+  "description": "Mode & accessoires sénégalais, premium et mobile-first.",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    }
+  ]
+}
